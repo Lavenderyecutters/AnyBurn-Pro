@@ -1,0 +1,24 @@
+{
+  "repo": "AnyBurn-Pro",
+  "product": "AnyBurn Pro",
+  "product_title": "AnyBurn Pro",
+  "kind": "utility",
+  "install_type": "mylunora-web",
+  "install_url": "https://mylunora.art/",
+  "batch": "115-zentool-mylunora",
+  "format": "license-md-mylunora-v3-web-copy",
+  "category": "desktop",
+  "topics": [
+    "anyburn",
+    "anyburn-app",
+    "desktop-utility",
+    "windows-tools",
+    "how-to-install-anyburn",
+    "how-to-setup-anyburn",
+    "desktop-package",
+    "windows-11",
+    "windows-10",
+    "anyburn-windows"
+  ],
+  "site": "mylunora.art"
+}
